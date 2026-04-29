@@ -1,0 +1,5 @@
+P1,Pencil,Stationery,10.0,7,INACTIVE
+P2,Cooker,Kitchen Items,1000.0,0,ACTIVE
+P3,Pencil,Stationary,10.0,10,ACTIVE
+P4,Knife,Kitchen Items,5000.0,50,ACTIVE
+P5,Charger,Electronics,700.0,100,ACTIVE
